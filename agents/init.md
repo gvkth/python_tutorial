@@ -1,0 +1,1 @@
+Dự án này dùng để tự học python
